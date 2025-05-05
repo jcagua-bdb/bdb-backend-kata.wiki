@@ -1,7 +1,7 @@
 ## Documentación del sistema - KATAS :
 
+### 1. Diseño del sistema Katas: [](https://github.com/jcagua-bdb/bdb-backend-kata/wiki/Diseño-del-Sistema:)
 
-[### 1. Diseño del sistema Katas:](https://github.com/jcagua-bdb/bdb-backend-kata/wiki/Diseño-del-Sistema:)
 
 ### 2. Modelo de Datos y BD relacional
 ### 3. Diseño API Rest de KATAS
