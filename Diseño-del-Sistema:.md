@@ -7,7 +7,8 @@ Angular 19
 ### 2. Backend : 
 
 Java v.21 LTS
+BD - Postgres v.17 
 
-** - Base de datos :  **
+### Diagrama Diseño de Sistema Katas:
+![KATAS](https://github.com/user-attachments/assets/39a28c7e-1dc7-4880-94db-bd21a20f1bf6)
 
-Postgres v17 
