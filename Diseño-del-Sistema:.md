@@ -1,8 +1,8 @@
 De acuerdo a la necesidad del caso de estudio, el sistema debe componerse de tres apartados como base del software
 
-### 1 Frontend :
+### 1. Frontend :
 
-Angular 19
+* Angular 19
 
 ### 2. Backend : 
 
