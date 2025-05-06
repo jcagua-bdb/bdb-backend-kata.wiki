@@ -10,5 +10,5 @@ De acuerdo a la necesidad del caso de estudio, el sistema debe componerse de tre
 * BD - Postgres v.17 
 
 ### Diagrama Diseño de Sistema Katas:
-![KATAS](https://github.com/user-attachments/assets/39a28c7e-1dc7-4880-94db-bd21a20f1bf6)
 
+![KATAS_INIT](https://github.com/user-attachments/assets/24aecde0-6d94-4c56-a181-40c4db65ef6d)
