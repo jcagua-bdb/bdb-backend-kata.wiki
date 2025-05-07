@@ -8,7 +8,7 @@ De acuerdo a la necesidad del caso de estudio, el sistema debe componerse de tre
 
 * Java v.21 LTS
 * Gestor Dependecias - Maven 
-* BD - Postgres v.17 
+* Container Docker - Image Postgres v.17 
 
 ### Diagrama Diseño de Sistema Katas:
 
