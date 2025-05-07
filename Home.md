@@ -8,4 +8,3 @@
 * [Wiki BD](https://dbdocs.io/jcagua/BD_KATAS)
 ### 3. Diseño API REST de KATAS:
 * [Link Swagger UI](https://app.swaggerhub.com/apis-docs/kata-2fc/KATA/1.0.0)
-### 4. Diseño Infraestructura
