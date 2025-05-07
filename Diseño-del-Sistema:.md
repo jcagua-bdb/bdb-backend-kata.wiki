@@ -2,7 +2,7 @@ De acuerdo a la necesidad del caso de estudio, el sistema debe componerse de tre
 
 ### 1. Frontend :
 
-* Angular 19
+* Angular
 
 ### 2. Backend : 
 
